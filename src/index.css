@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #F6F3EF;
+  --color-text: #1C2730;
+  --color-accent: #2C6F82;
+  --color-secondary: #D9B07C;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Nunito', sans-serif;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F6F3EF;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9B07C;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2C6F82;
+}
+
+/* Harbor Tide line custom visual hook */
+.tide-line {
+  position: relative;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--color-secondary) 15%, var(--color-accent) 50%, var(--color-secondary) 85%, transparent);
+  opacity: 0.3;
+}
+
+.tide-line-light {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(44, 111, 130, 0.2) 20%, rgba(44, 111, 130, 0.4) 50%, rgba(44, 111, 130, 0.2) 80%, transparent);
+}
